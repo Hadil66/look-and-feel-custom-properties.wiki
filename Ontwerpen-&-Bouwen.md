@@ -11,12 +11,6 @@ Voor de Living style guide heb ik de custom properties toegepast. Ik heb de vari
     --font-h: 32px;
 }`
 
-`.dark-mode {
-    --clr-dark: #FFFFFF;
-    --clr-light: #333;
-    --clr-primary-2:#60C5F8;
-}`
-
 `.contrast-mode {
     --clr-dark: #FFFFFF;
     --clr-light:#FFFFFF;
@@ -32,5 +26,14 @@ Voor de Living style guide heb ik de custom properties toegepast. Ik heb de vari
 }`
 
 ![RzyhStUcwG](https://github.com/Hadil24A/look-and-feel-custom-properties/assets/144008714/4bd90572-afa9-4a45-ab90-c58ffaecf751)
+
+`.dark-mode {
+    --clr-dark: #FFFFFF;
+    --clr-light: #333;
+    --clr-primary-2:#60C5F8;
+}`
+![1oq8JO0hJQ](https://github.com/Hadil24A/look-and-feel-custom-properties/assets/144008714/2ae64cf0-65b9-405d-8085-21c27016d2b1)
+
+
 
 [Living style guide](https://akikosophia.github.io/look-and-feel-living-styleguide/Pages-html/Iconsbuttons.html)
