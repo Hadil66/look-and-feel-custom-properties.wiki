@@ -1,5 +1,9 @@
 ## Custom properties Funda
 
+### Breakdownschets
+
+![284891778-a57825bb-b40e-4978-9fe7-70a38cab5b2b](https://github.com/Hadil24A/look-and-feel-custom-properties/assets/144008714/b80ee4bb-37aa-4fe2-9a35-5187063ede8b)
+
 Ik heb een gedeelte van mijn Funda site herschreven en de custom properties toegepast.
 
 `header {
