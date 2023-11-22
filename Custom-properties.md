@@ -8,6 +8,10 @@ Ik heb een gedeelte van mijn Funda site herschreven en de custom properties toeg
     width: 100%;
 }`
 
+
+***
+
+
 `:root {
     --clr-dark: #333;
     --clr-light:#FFFFFF;
@@ -15,6 +19,10 @@ Ik heb een gedeelte van mijn Funda site herschreven en de custom properties toeg
     --clr-primary: #F7A100;
     --clr-primary-2:#0071B3;
 }`
+
+
+***
+
 
 
 `h1 {
@@ -26,6 +34,10 @@ Ik heb een gedeelte van mijn Funda site herschreven en de custom properties toeg
     padding: 0.5em 0 0.5em 0;
     text-align: center;
 }`
+
+
+***
+
 
 ### Dit is het eindresultaat met de custom properties.
 ![N5RRlfDbpL](https://github.com/Hadil24A/look-and-feel-custom-properties/assets/144008714/a6940e6f-c3c1-4237-8cd0-88820f510ee5)
