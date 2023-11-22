@@ -41,4 +41,4 @@ Voor de Living style guide heb ik de custom properties toegepast. Ik heb de vari
 ![TAXv791ixa](https://github.com/Hadil24A/look-and-feel-custom-properties/assets/144008714/6c121df1-1572-4a73-83c4-3a023d815362)
 
 
-[Living style guide](https://akikosophia.github.io/look-and-feel-living-styleguide/Pages-html/Iconsbuttons.html)
+### [Living style guide](https://akikosophia.github.io/look-and-feel-living-styleguide/Pages-html/Iconsbuttons.html)
