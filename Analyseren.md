@@ -7,12 +7,20 @@ Dit is de stijling die ik eerst had voor de living style guide. Ik heb geen cust
     font-size: 1em;
 }`
 
+
+***
+
+
 `.heart, .account-human , .filled-heart {
     color: #0071B3;
     height: 2em;
     margin: auto 5px;
     margin-left: 2em;
 }`
+
+
+***
+
 
 `.socials {
     display: flex;
