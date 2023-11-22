@@ -1,5 +1,5 @@
 ## Custom properties Living style guide
-Voor de Living style guide heb ik ook de custom properties toegepast. Ik heb de variabelen voor de kleuren en de fontgroottes gebruikt.
+Voor de Living style guide heb ik de custom properties toegepast. Ik heb de variabelen voor de kleuren en de fontgroottes gebruikt.
 
 `:root {
     --clr-dark: #333;
